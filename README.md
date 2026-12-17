@@ -78,21 +78,6 @@ Every component has at least 0.2 in of clearance to its neighbours and to the wa
 
 ---
 
-## Repository contents
-
-| Folder | File | What it is |
-|---|---|---|
-| `Assembly File/` | `Control Box Assembly.SLDASM` | SolidWorks assembly of the full control box |
-| `Documents/` | `Componet Measurements.pdf` | Measured dimensions of every component |
-| | `Layout plan - wiring and airflow.png` | The layout, wiring and airflow diagram above |
-| `Part Files/` | `KOAH_base.SLDPRT` | The case (enclosure) |
-| | `Mini Fan 50mm.SLDPRT` | JZK 5010 exhaust fan |
-| | `Power Supply.STEP`, `Ethernet Switch.STEP`, `Voltage Converter.STEP`, `Camera Port Hub.STEP`, `Display Port Hub.STEP`, `Special Mini Computer.STEP` | Detailed component models, each kept within its measured size |
-| | `Power Supply - fan down (case coordinates).STEP` | Power supply already flipped and placed in the case |
-| | `Control Box Assembly.STEP` | Full assembly, case included, as neutral STEP. Opens in any CAD program |
-| | `Build Control Box Assembly.bas` | SolidWorks macro that turns the STEP parts into `.SLDPRT` files and builds the assembly |
-| | `README.txt` | Short instructions for the macro |
-
 ## Opening the design
 
 - **SolidWorks:** open `Assembly File/Control Box Assembly.SLDASM`.
