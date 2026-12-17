@@ -2,7 +2,7 @@
 
 Hardware layout for the **ROV topside control box**. This is the portable case that powers the robot and connects it to the pilot station. It holds the power electronics, the networking, five computers and the video hubs, all arranged for short cable runs and a clear cooling path.
 
-![Control box layout: wiring and airflow](Documents/Layout%20plan%20-%20wiring%20and%20airflow.png)
+![Control box layout: wiring and airflow](Tehncial%20Documents/Layout%20plan%20-%20wiring%20and%20airflow.png)
 
 *Top view of the case floor (16.75 × 11.18 in). Coloured lines show each circuit, blue arrows show the airflow, and hatched areas are kept clear for connectors and cable bends.*
 
